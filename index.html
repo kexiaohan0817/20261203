@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formosa 福爾摩沙</title>
+<link rel="stylesheet" href="css/style.css">
+<!-- 第三方函式庫（需連網）。想離線使用可下載到 libs/ 並改成本機路徑 -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+<div id="title" class="panel"><h1>Formosa 福爾摩沙</h1><p id="guide"></p></div>
+<div id="btns" class="panel"><button id="bLang">English</button><button id="bNight">🌙</button><button id="bEdit" title="角色設定">👤</button></div>
+<div id="card" class="panel"></div>
+<div id="label"></div>
+<div id="toast"></div>
+<div id="setup" class="panel">
+  <h2>建立你的角色</h2>
+  <label>暱稱 <input id="oName" type="text" maxlength="8" value="旅人小福"></label>
+  <label>上衣顏色 <input id="oShirt" type="color" value="#e74c3c"></label>
+  <label>頭髮顏色 <input id="oHair" type="color" value="#222222"></label>
+  <label>戴帽子 <input id="oHat" type="checkbox" checked></label>
+  <label>背背包 <input id="oPack" type="checkbox" checked></label>
+  <label>寵物 <select id="oPet"><option value="none">無</option><option value="dog">柴犬</option><option value="cat">貓咪</option></select></label>
+  <button id="oGo">開始旅程</button>
+</div>
+
+<!-- 載入順序很重要：資料 → 核心工具 → 物件 → 人物 → 場景 → p5 主程式 -->
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/people.js"></script>
+<script src="js/world.js"></script>
+<script src="js/customize.js"></script>
+<script src="js/sketch.js"></script>
+</body>
+</html>
